@@ -1,0 +1,27 @@
+# Vivado
+*.cache/
+*.hw/
+*.runs/
+*.sim/
+*.ip_user_files/
+*.gen/
+*.srcs/
+*.xpr
+*.jou
+*.log
+*.str
+.Xil/
+vivado_pid*
+
+# Vitis
+vitis_ws/
+_ide/
+.metadata/
+*.elf
+Debug/
+Release/
+
+# local
+mock
+mock.exe
+*.o
